@@ -20,7 +20,7 @@
 ### 📅 2025년 4월
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |----|----|----|----|----|----|----|
-|    |    | [1](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E01) | [2](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E02) | [3](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E03) | [4](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E04) | 5 |
+|    |    | [1](https://github.com/koo-rogie/js-start/wiki/%F0%9F%93%86-2025.04.01-%E2%80%90-if,-else,-else-if) | [2](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E02) | [3](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E03) | [4](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E04) | 5 |
 | 6 | [7](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E07) | [8](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E08) | [9](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E09) | [10](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E10) | [11](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E11) | 12 |
 | 13 | [14](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E14) | [15](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E15) | [16](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E16) | [17](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E17) | [18](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E18) | 19 |
 | 20 | [21](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E21) | [22](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E22) | [23](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E23) | [24](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E24) | [25](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E25) | 26 |
