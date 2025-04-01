@@ -14,8 +14,8 @@
 | 2  | 3  | 4  | 5  | 6  | 7  | 8 |
 | 9  | 10 | 11 | 12 | 13 | 14 | 15 |
 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
-| 23 | 24 | 25 | 26 | [27](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E03%2E27) | [28](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E03%2E28) | 29 |
-| 30 | [31](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E03%2E31) |    |    |    |    |    |
+| 23 | 24 | 25 | 26 | [27](https://github.com/koo-rogie/js-start/wiki/%F0%9F%93%86-2025.03.27-%E2%80%90-hello-javascript) | [28](https://github.com/koo-rogie/js-start/wiki/%F0%9F%93%86-2025.03.28-%E2%80%90--javascript-variable) | 29 |
+| 30 | [31](https://github.com/koo-rogie/js-start/wiki/%F0%9F%93%86-2025.03.31-%E2%80%90-javascript-operator) |    |    |    |    |    |
 
 ### 📅 2025년 4월
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
