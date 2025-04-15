@@ -3,7 +3,7 @@
 # ✨ 자바스크립트를 배우는 github입니다 ✨
 
 **📅 배운 기간**
-2025.03.27 ~ 2025.05.15
+2025.03.27 ~ 2025.05.08
 </div>
 
 ## 정리
@@ -18,7 +18,7 @@
 | 23 | 24 | 25 | 26 | [27](https://github.com/koo-rogie/js-start/wiki/%F0%9F%93%86-2025.03.27-%E2%80%90-hello-javascript) | [28](https://github.com/koo-rogie/js-start/wiki/%F0%9F%93%86-2025.03.28-%E2%80%90--javascript-variable) | 29 |
 | 30 | [31](https://github.com/koo-rogie/js-start/wiki/%F0%9F%93%86-2025.03.31-%E2%80%90-javascript-operator) |    |    |    |    |    |
 
-### 📅 2025년 4월
+### 📅 2025년 4월 (휴강일 4일, 18일)
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |----|----|----|----|----|----|----|
 |    |    | [1](https://github.com/koo-rogie/js-start/wiki/%F0%9F%93%86-2025.04.01-%E2%80%90-if,-else,-else-if) | [2](https://github.com/koo-rogie/js-start/wiki/%F0%9F%93%86-2025.04.02-%E2%80%90-switch,-while,-for) | [3](https://github.com/koo-rogie/js-start/wiki/%F0%9F%93%86-2025.04.03-%E2%80%90-break,-continue,-Object,-function) | 4 | 5 |
@@ -27,7 +27,7 @@
 | 20 | [21](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E21) | [22](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E22) | [23](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E23) | [24](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E24) | [25](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E25) | 26 |
 | 27 | [28](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E28) | [29](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E29) | [30](https://github.com/koo-rogie/js-start/wiki/📆-2025%2E04%2E30) |    |    |    |
 
-### 📅 2025년 5월
+### 📅 2025년 5월 (휴강일 1일 ~ 6일)
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |----|----|----|----|----|----|----|
 |    |    |    |    | 1 | 2 | 3 |
